@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitBuddy Fitness App</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🏋️ FitBuddy Fitness Tracker</h1>
+    <p>Log your workout activity below:</p>
+
+    <form id="activityForm">
+      <input type="text" id="activity" placeholder="Enter activity (e.g., Push-ups)" required />
+      <button type="submit">Log Activity</button>
+    </form>
+
+    <h2>Activity Log</h2>
+    <ul id="activityList">
+      {% for a in activities %}
+      <li>{{ a.activity }} - {{ a.time }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
